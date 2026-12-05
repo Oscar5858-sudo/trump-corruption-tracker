@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1120"/>
+      <stop offset="1" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1200" height="8" fill="#38bdf8"/>
+  <text x="80" y="300" font-family="Arial, sans-serif" font-size="72" font-weight="bold" fill="#f8fafc">Political Corruption Tracker</text>
+  <text x="80" y="380" font-family="Arial, sans-serif" font-size="40" fill="#94a3b8">POIDH Bounty #1577</text>
+  <text x="80" y="560" font-family="Arial, sans-serif" font-size="28" fill="#64748b">poidh.xyz/base/bounty/1577</text>
+</svg>
