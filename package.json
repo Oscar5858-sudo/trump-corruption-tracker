@@ -8,7 +8,8 @@
     "build": "vite build",
     "preview": "vite preview",
     "validate-data": "node scripts/validate-data.js",
-    "make-og": "node scripts/make-og.js"
+    "make-og": "node scripts/make-og.js",
+    "test": "node tests/null-safety.test.js"
   },
   "dependencies": {
     "framer-motion": "^11.3.0",

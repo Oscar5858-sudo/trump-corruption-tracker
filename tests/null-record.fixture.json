@@ -1,0 +1,4 @@
+[
+  {"id":9999,"event_date":null,"date_precision":"day","report_date":null,"category":"Unknown Category","status":"Allegation","title":"Test record with nulls","description":"Fixture only. Never shipped in public/data.json.","amount_usd":null,"amount_note":null,"entities":[],"publisher":null,"source_url":null,"source_type":"news","confidence":1,"duplicate_of":null,"verified":false},
+  {"id":9998,"event_date":"2025-06-15","date_precision":"month","report_date":"not-a-date","category":"Crypto","status":"Allegation","title":"Placeholder URL fixture","description":"Fixture only.","amount_usd":null,"amount_note":null,"entities":[],"publisher":null,"source_url":"https://example.com/PASTE_REAL_URL","source_type":"news","confidence":2,"duplicate_of":null,"verified":true}
+]
